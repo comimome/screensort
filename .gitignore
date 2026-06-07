@@ -1,0 +1,29 @@
+CLAUDE.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+htmlcov/
+.coverage
+
+# 環境変数
+.env
+.env.*
+!.env.example
+
+# テスト用画像（個人情報を含む可能性）
+tests/fixtures/personal/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# エディタ
+.vscode/settings.json
+.idea/
